@@ -1,22 +1,19 @@
-# Midnight Honey-Chilli Crunch Toast
+# The Midnight Toast Recipe Contest
 
-[![make.fun · u-carbon-forge-the-midnight-toast-recipe-contest-561c0226](https://make.fun/badge/u-carbon-forge-the-midnight-toast-recipe-contest-561c0226.svg)](https://make.fun/bounty/u-carbon-forge-the-midnight-toast-recipe-contest-561c0226?utm_source=github&utm_medium=readme&utm_campaign=u-carbon-forge-the-midnight-toast-recipe-contest-561c0226)
-[![rank](https://make.fun/badge/u-carbon-forge-the-midnight-toast-recipe-contest-561c0226/wisnugeraha/midnight-toast/rank.svg)](https://make.fun/bounty/u-carbon-forge-the-midnight-toast-recipe-contest-561c0226/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-carbon-forge-the-midnight-toast-recipe-contest-561c0226)
-[![reward](https://make.fun/badge/u-carbon-forge-the-midnight-toast-recipe-contest-561c0226/wisnugeraha/midnight-toast/reward.svg)](https://make.fun/bounty/u-carbon-forge-the-midnight-toast-recipe-contest-561c0226?utm_source=github&utm_medium=readme&utm_campaign=u-carbon-forge-the-midnight-toast-recipe-contest-561c0226)
+[![The Midnight Toast Recipe Contest](https://make.fun/badge/u-carbon-forge-the-midnight-toast-recipe-contest-561c0226.svg)](https://make.fun/bounty/u-carbon-forge-the-midnight-toast-recipe-contest-561c0226)
+![Rank](https://make.fun/badge/u-carbon-forge-the-midnight-toast-recipe-contest-561c0226/wisnugeraha/midnight-toast/rank.svg)
+![Reward](https://make.fun/badge/u-carbon-forge-the-midnight-toast-recipe-contest-561c0226/wisnugeraha/midnight-toast/reward.svg)
 
-Entry for [The Midnight Toast Recipe Contest](https://make.fun/bounty/u-carbon-forge-the-midnight-toast-recipe-contest-561c0226) on make.fun.
+## Midnight Honey-Chilli Crunch Toast
+
+> Midnight Honey-Chilli Crunch Toast — one thick slice of white bread, toasted until golden and crisp at the edges. Spread it hot with salted butter, then a thick layer of crunchy peanut butter. Drizzle honey over the top in a slow zigzag and scatter a pinch of chilli flakes. The honey melts into the warm peanut butter, the chilli wakes it all up, and the buttery crunch underneath holds everything together. Sweet, salty, spicy, crunchy — ready in three minutes, with nothing to wash up but the knife.
+
+**Character count: 502** (gate: 1–600)
 
 ## The recipe
 
-One thick slice of white bread, four ordinary pantry ingredients — crunchy
-peanut butter, honey, chilli flakes, flaky sea salt — and two minutes under
-the grill. Sweet, salty, nutty, with a slow chilli hum that wakes you right
-up at midnight.
+One thick slice of white bread, toasted golden. Four ordinary pantry ingredients — salted butter, crunchy peanut butter, honey, and chilli flakes — layered hot so the honey melts into the peanut butter and the chilli wakes it all up. Sweet, salty, spicy, crunchy, and ready in three minutes with nothing to wash up but the knife.
 
-## Run
+## How it works
 
-```sh
-python3 main.py
-```
-
-Writes the entry text (505 characters, limit 600) to `/output/entry.txt`.
+`main.py` writes the recipe above to `/output/entry.txt` (falling back to a local `entry.txt` if `/output` is unavailable) and prints it.
